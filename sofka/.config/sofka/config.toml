@@ -1,0 +1,11 @@
+[skin]
+background = true
+
+[[plugins]]
+key = "shift-o"
+name = "Open-browser"
+command = "host=$(kubectl get ingress \"$1\" -n \"$2\" -o jsonpath='{.spec.rules[0].host}') && xdg-open \"https://$host\""
+args = ["$NAME", "$NAMESPACE"]
+scopes = ["ingresses"]
+mutating = false
+shell = true
