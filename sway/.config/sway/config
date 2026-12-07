@@ -266,6 +266,7 @@ exec discord
 exec steam
 exec kitty -e sh ~/.local/scripts/ta
 exec thunderbird
+exec easyeffects -w
 
 # nm-applet
 exec nm-applet --indicator
